@@ -1,0 +1,12 @@
+../Core/app/comio.h:68:2:maxssau::COMIO::COMIO()	16	static
+../Core/app/comio.h:72:2:maxssau::COMIO::~COMIO()	16	static
+../Core/app/comio.h:107:7:bool maxssau::COMIO::ParsePack(uint8_t*, unsigned int)	56	static
+../Core/app/app.cpp:13:6:void init_app()	4	static
+../Core/app/app.cpp:19:6:void app()	4	static
+../Core/app/app.cpp:24:6:void USB_Receive_IT(uint8_t*, uint32_t*)	16	static
+../Core/app/app.cpp:29:6:bool ExecuteMessage(uint8_t*, maxssau::COMIO_COMMAND)	16	static
+../Core/app/app.cpp:33:6:bool Transmit_Function(uint8_t*, unsigned int)	16	static
+../Core/app/app.cpp:36:1:void __static_initialization_and_destruction_0()	8	static
+../Core/app/app.cpp:36:1:void __static_initialization_and_destruction_1()	8	static
+../Core/app/app.cpp:36:1:cpp)	8	static
+../Core/app/app.cpp:36:1:cpp)	8	static
